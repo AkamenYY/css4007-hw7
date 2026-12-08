@@ -1,0 +1,4 @@
+# Python 3.13.18
+gymnasium==1.4.0
+numpy==2.5.5
+matplotlib==3.11.2
